@@ -1,0 +1,41 @@
+# Arduino/ESP32 specific
+*.bin
+*.elf
+*.hex
+*.map
+
+# Build directories
+build/
+.build/
+*.build/
+
+# IDE specific files
+.vscode/
+.idea/
+*.code-workspace
+
+# macOS
+.DS_Store
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Backup files
+*.bak
+*~
+*.swp
+*.tmp
+
+# Arduino IDE autosave
+*.autosave
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Logs
+*.log
